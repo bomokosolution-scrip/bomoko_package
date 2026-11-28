@@ -3,7 +3,6 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../core/app_state.dart';
 import '../core/native.dart';
-import '../core/theme.dart';
 import 'widgets.dart';
 
 const _whatsapp = '243891989036';

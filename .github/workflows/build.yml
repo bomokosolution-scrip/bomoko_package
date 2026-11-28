@@ -38,7 +38,7 @@ jobs:
         run: flutter pub get
 
       - name: Analyse statique
-        run: flutter analyze --no-fatal-infos --no-fatal-warnings
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings lib test
 
       - name: Build APK release (par architecture + universel)
         run: |
