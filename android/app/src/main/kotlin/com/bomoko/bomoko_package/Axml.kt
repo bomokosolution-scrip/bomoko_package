@@ -1,4 +1,4 @@
-package com.bomoko.`package`
+package com.bomoko.bomoko_package
 
 import java.nio.ByteBuffer
 import java.nio.ByteOrder

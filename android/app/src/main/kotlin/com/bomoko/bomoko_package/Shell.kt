@@ -1,4 +1,4 @@
-package com.bomoko.`package`
+package com.bomoko.bomoko_package
 
 /** Exécution de commandes via `su` (mode root). */
 object Shell {
