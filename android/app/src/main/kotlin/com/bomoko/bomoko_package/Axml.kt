@@ -3,7 +3,7 @@ package com.bomoko.bomoko_package
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
 
-/** Décodeur minimal de XML binaire Android (AndroidManifest.xml, res/*.xml) vers du texte. */
+/** Décodeur minimal de XML binaire Android (AndroidManifest.xml, les XML de res/) vers du texte. */
 object Axml {
 
     fun isAxml(b: ByteArray): Boolean =
